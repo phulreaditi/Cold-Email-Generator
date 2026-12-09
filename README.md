@@ -6,7 +6,7 @@ The **Cold Email Generator** is a Generative AI‑powered application that aut
 It uses **LangChain**, **Groq’s Llama 3.3 model**, and **Streamlit** to extract job details from career pages and generate personalized cold emails for Computer Science‑related roles.
 
 ---
-##_Demo Link_
+## __Demo Link__
 https://drive.google.com/file/d/1thZhGiNHgqpMkj9RZSiHs2tBS8bfsxva/view?usp=drive_link
 
 ## __Features__
