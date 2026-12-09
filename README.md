@@ -7,7 +7,7 @@ It uses **LangChain**, **Groq’s Llama 3.3 model**, and **Streamlit** to ex
 
 ---
 ## __Demo Link__
-https://drive.google.com/file/d/1thZhGiNHgqpMkj9RZSiHs2tBS8bfsxva/view?usp=drive_link
+https://drive.google.com/file/d/1x0pU98BYOIRLLtaw_BOPHSYAbMEKD45H/view?usp=drive_link
 
 ## __Features__
 - Scrapes job descriptions directly from career websites  
